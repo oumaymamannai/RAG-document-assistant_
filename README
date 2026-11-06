@@ -1,10 +1,6 @@
-# Assistant de recherche documentaire (en cours)
-
-Chatbot RAG qui répond à des questions à partir de plusieurs PDF
-et cite le document et la page utilisés.
-
-## Contenu
-- jour1.py à jour7.py : étapes d'apprentissage (API, ML, LLM, prompt, embeddings)
+# Assistant de recherche documentaire 
+Développement d’un chatbot intelligent de recherche documentaire basé sur le RAG, combinant recherche sémantique et modèles de langage (LLM)
+pour interroger des documents PDF, générer des réponses pertinentes et fournir les références précises des sources (document et numéro de page).
 
 ## Installation
 python -m venv .venv
