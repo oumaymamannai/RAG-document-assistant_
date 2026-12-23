@@ -1,4 +1,7 @@
 .venv/
+chroma_db/
+index.json
 __pycache__/
+pdfs/
 *.pyc
 .env
